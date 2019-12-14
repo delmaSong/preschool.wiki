@@ -42,4 +42,7 @@
 - 위키란?
 - markdown의 용도는?
 - read.md 파일은?
+- 기존에 사용하던 언어(Java)와 Swift의 차이점은?
+  - 자바는 가비지 컬렉터(Garbage Collector)가 있어 JVM이 메모리를 관리해주는 반면, swift는 메모리 관리를 위해 ARC(Automatic Reference Counting)을 지원해 사용자가 직접 메모리를 관리한다.
+  -  
 
